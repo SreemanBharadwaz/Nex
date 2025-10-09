@@ -41,3 +41,23 @@ export const formatPercent = (value: number, decimals: number = 1) => {
 export const formatNumber = (value: number) => {
   return new Intl.NumberFormat('en-US').format(value);
 };
+
+export const formatTime = (time: string) => {
+  try {
+    return new Date(`2000-01-01T${time}`).toLocaleTimeString('en-US', {
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true,
+    });
+  } catch {
+    return time;
+  }
+};
+
+export const formatCurrency = (amount: number, currency: string = 'USD') => {
+  return formatMoney(amount, currency);
+};
+
+export const formatPercentage = (value: number) => {
+  return formatPercent(value * 100, 1);
+};

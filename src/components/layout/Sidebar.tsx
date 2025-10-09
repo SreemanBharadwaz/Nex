@@ -80,7 +80,13 @@ const navigation = [
       { name: 'My Payslips', href: '/payslips', icon: FileText },
     ]
   },
-  { name: 'Admin', href: '/admin', icon: Settings },
+  { 
+    name: 'Admin', 
+    children: [
+      { name: 'Users & Roles', href: '/users', icon: Users },
+      { name: 'Settings', href: '/settings', icon: Settings },
+    ]
+  },
 ];
 
 export const Sidebar = () => {

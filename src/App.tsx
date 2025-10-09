@@ -12,6 +12,12 @@ import Login from "./pages/Login";
 import Onboarding from "./pages/Onboarding";
 import Projects from "./pages/Projects";
 import Leave from "./pages/Leave";
+import Attendance from "./pages/Attendance";
+import Payroll from "./pages/Payroll";
+import Shifts from "./pages/Shifts";
+import Users from "./pages/Users";
+import Risks from "./pages/Risks";
+import Revenue from "./pages/Revenue";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -50,6 +56,12 @@ const App = () => {
                           <Route path="/onboarding" element={<Onboarding />} />
                           <Route path="/projects" element={<Projects />} />
                           <Route path="/leave" element={<Leave />} />
+                          <Route path="/attendance" element={<Attendance />} />
+                          <Route path="/payroll" element={<Payroll />} />
+                          <Route path="/shifts" element={<Shifts />} />
+                          <Route path="/users" element={<Users />} />
+                          <Route path="/risks" element={<Risks />} />
+                          <Route path="/revenue" element={<Revenue />} />
                           <Route path="*" element={<NotFound />} />
                         </Routes>
                       </main>
