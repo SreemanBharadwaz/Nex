@@ -19,6 +19,11 @@ import Users from "./pages/Users";
 import Risks from "./pages/Risks";
 import Revenue from "./pages/Revenue";
 import NotFound from "./pages/NotFound";
+import Settings from "./pages/Settings";
+import Compliance from "./pages/Compliance";
+import AccessControl from "./pages/AccessControl";
+import Approvals from "./pages/Approvals";
+import Payslips from "./pages/Payslips";
 
 const queryClient = new QueryClient();
 
@@ -54,6 +59,8 @@ const App = () => {
                         <Routes>
                           <Route path="/" element={<Dashboard />} />
                           <Route path="/onboarding" element={<Onboarding />} />
+                          <Route path="/access-control" element={<AccessControl />} />
+                          <Route path="/compliance" element={<Compliance />} />
                           <Route path="/projects" element={<Projects />} />
                           <Route path="/leave" element={<Leave />} />
                           <Route path="/attendance" element={<Attendance />} />
@@ -62,6 +69,9 @@ const App = () => {
                           <Route path="/users" element={<Users />} />
                           <Route path="/risks" element={<Risks />} />
                           <Route path="/revenue" element={<Revenue />} />
+                          <Route path="/approvals" element={<Approvals />} />
+                          <Route path="/payslips" element={<Payslips />} />
+                          <Route path="/settings" element={<Settings />} />
                           <Route path="*" element={<NotFound />} />
                         </Routes>
                       </main>

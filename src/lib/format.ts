@@ -1,27 +1,27 @@
 // Formatting utilities
 import { format, formatDistance } from 'date-fns';
 
-export const formatDate = (date: string | Date, formatStr: string = 'MMM dd, yyyy') => {
+export const formatDate = (date: string | Date, formatStr: string = 'MMM dd, yyyy'): string => {
   try {
     return format(new Date(date), formatStr);
   } catch {
-    return date;
+    return String(date);
   }
 };
 
-export const formatDateTime = (date: string | Date) => {
+export const formatDateTime = (date: string | Date): string => {
   try {
     return format(new Date(date), 'MMM dd, yyyy HH:mm');
   } catch {
-    return date;
+    return String(date);
   }
 };
 
-export const formatRelative = (date: string | Date) => {
+export const formatRelative = (date: string | Date): string => {
   try {
     return formatDistance(new Date(date), new Date(), { addSuffix: true });
   } catch {
-    return date;
+    return String(date);
   }
 };
 
